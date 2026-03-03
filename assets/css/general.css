@@ -1,0 +1,257 @@
+/*******
+* BASE *
+********/
+@font-face {
+    font-family: Eagle-Lake;
+    src: url(../fonts/EagleLake-Regular.ttf);
+}
+
+@font-face {
+    font-family: Grenze-Gotisch;
+    src: url(../fonts/GrenzeGotisch-VariableFont_wght.ttf);
+}
+
+@font-face {
+    font-family: Instrument-Serif;
+    src: url(../fonts/InstrumentSerif-Italic.ttf);
+    font-style: italic;
+}
+
+@font-face {
+    font-family: Instrument-Serif;
+    src: url(../fonts/InstrumentSerif-Regular.ttf);
+    font-style: normal;
+}
+
+@font-face {
+    font-family: Ysabeau-Office;
+    src: url(../fonts/YsabeauOffice-Italic-VariableFont_wght.ttf);
+    font-style:italic;
+}
+
+@font-face {
+    font-family: Ysabeau-Office;
+    src: url(../fonts/YsabeauOffice-VariableFont_wght.ttf);
+    font-style: normal;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Ysabeau-Office';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  color: black;
+}
+
+body {
+    background-color: #FFF;
+    /*height: 100vh;
+    width: 100wh;*/
+}
+
+h1 {
+    font-family: 'Grenze-Gotisch';
+    font-size: 42px;
+    font-weight: 800;
+    margin: 0 0 -10px 0;
+}
+
+h2 {
+    font-family: 'Instrument-Serif';
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 400;
+    margin: 0 0 25px 0;
+}
+
+a {
+    font-style: normal;
+    text-decoration: underline;
+}
+
+a:hover {
+    font-style: normal;
+    text-decoration: none;
+    background-image: linear-gradient(10deg, #0aeff3, #f0980a);
+    background-position: bottom;
+    background-size: 100% 25%;
+    background-repeat: no-repeat;
+}
+
+a:visited {
+    color: #1f6c6d;
+}
+
+nav {
+    display: flex;
+    width: 100%;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px 50px;
+    /*position: fixed;*/
+}
+
+input, select, label {
+    display: block;
+}
+
+form {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-content: center;
+    padding: 10px 0;
+}
+
+form input[type=text] {
+    font-weight: 400;
+    background-color: #EAEAEA;
+}
+
+form label,
+form input,
+form select,
+form button,
+form option {
+    font-size: 12px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    empty-cells: show;
+}
+
+tr {
+    border-bottom: 2px solid black;
+}
+
+th, td {
+    padding: 5px 10px;
+    text-align: left;
+}
+
+thead th {
+    font-weight: 800;
+}
+
+td div {
+    width: 30px;
+    height: 30px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+td div img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+footer {
+    display: block;
+    width: 100%;
+    background-color: #EAEAEA;
+    height: 130px;
+    margin: 10px auto 0 auto;
+    position: relative;
+    bottom: 0px;
+    align-content: end;
+}
+
+footer p {
+    text-align: center;
+    font-size: 14px;
+    margin: 0 auto 10px auto;
+    width: 50%;
+}
+
+footer span {
+    text-align: center;
+    font-size: 12px;
+    margin: 0 auto 10px auto;
+    width: 50%;
+}
+
+footer button {
+    display: block;
+    margin: 10px auto;
+    font-size: 16px;
+    width: 150px;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: yellow;
+}
+
+
+
+
+/*********
+* LAYOUT *
+**********/
+#base {
+    margin: auto;
+    padding: 20px 100px;
+    height: 33%;
+}
+
+#lista {
+    display: flex;
+    justify-content: center;
+    padding: 20px 50px;
+    height: 350px;
+    overflow-y: auto;
+}
+
+
+/**********
+* MODULES *
+***********/
+.main-menu {
+    text-align: center;
+    background-color: #EAEAEA;
+    width: 100%;
+    margin: 0;
+}
+
+.main-menu li {
+    margin: 0 10px;
+    display: inline;
+}
+
+.main-menu ul {
+    margin: 0 10px;
+    list-style: none outside none;
+    margin: 0px;
+    padding: 0;
+    text-align: center;
+}
+
+.heading {
+    text-align: center;
+}
+
+.lfiltros {
+    display: block;
+    width: 50%;
+    align-items: center;
+    margin: 0 0 0 auto;
+}
+
+.linput {
+    float:left;
+    margin-right: 20px;
+    padding: 5px;
+}
+
+
+
+/********
+* STATE *
+*********/
